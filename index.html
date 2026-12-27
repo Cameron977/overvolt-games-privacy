@@ -27,7 +27,7 @@
 <p>The game keeps your progress, the company name you choose and your settings in its private storage on your device. It also reads the phone's language, text size, clock and time zone, and whether another app is playing sound, but not which app or what it plays. This is used only on the device: to choose the language and text size, count what your garage earns while the game is closed, and stay silent over your music.</p>
 <p>If you played an earlier version, its last save stays on the phone as a separate, unchanged file, together with what was recorded in it, for example the age group if you chose one.</p>
 <p>The game also keeps on the phone a short list of its own errors: what went wrong, when and on which screen. It asks Android why it was closed the last time. This list is not sent anywhere and is not part of the backup described below. In the "About" window you can read the error report in full and, if you wish, email it to us yourself. The report contains the phone model, Android version, screen size, language, memory use, the result of the speed check, how the last Google sign-in and the last request for notifications ended (with the versions of Google's services and the signature of the game itself), and the list of errors. It contains no name, no account, no device identifiers and no saved progress.</p>
-<p>The game itself requests two Android permissions: vibration and notifications. The others, such as internet access and the advertising ID, are needed by the ad library described below, and Android does not ask you about them on the screen. Notifications are optional: the game asks once whether to remind you when something is ready, sends no more than two a day, never at night, and you can turn them off in Settings. The phone shows them by itself, nothing goes over the internet.</p>
+<p>The game itself requests two Android permissions: vibration and notifications. The others, such as internet access and the advertising ID, are needed only for the videos described below. Notifications are optional: the game asks once whether to remind you when something is ready, sends no more than two a day, never at night, and you can turn them off in Settings. The phone shows them by itself, nothing goes over the internet.</p>
 
 <h3 id="cloud-en">Google Play Games: your progress in your own account</h3>
 <p>Google Play Games can keep a copy of your progress so that you can continue on another phone. If the phone already has a Play Games profile, the game signs in to it by itself when it starts. If there is no profile, the game does not sign in until you tap "Sign in to Google Play Games". You can play without signing in: your progress then stays on the phone.</p>
@@ -37,10 +37,22 @@
 <p>To stop the game from signing in by itself, open the Google Play Store, tap your profile icon, then Settings, General, Play Games profile, Sign in account. The game goes on working without it.</p>
 
 <h3 id="ads-en">Ads for a bonus</h3>
-<p>Starting with version 1.3, the game has video ads. They play only when you tap "Watch an ad" yourself, and they give a bonus inside the game. You never have to watch them: everything in the game is available without them. The videos are shown by Unity (the Unity LevelPlay and Unity Ads services of Unity Technologies).</p>
-<p>Before the first video the game asks which ads you want, and until you answer the ad library sends nothing. "Regular ads" are not based on your interests: the game does not pass your phone's advertising ID to Unity. "Ads based on my interests" are only for people who are 18 or older and agree: then Unity and its partners also use the advertising ID. The bonus is the same either way. You can change your choice at any time in the game's settings.</p>
-<p>To show a video, count views and prevent fraud, Unity receives your IP address and an approximate location derived from it, information about the device and its identifiers, what you did with the ad, how long you use the app, and technical information about how the ad worked. It shares part of this with its advertising partners. Unity does this under <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">its own policy</a>. You can see and delete the data collected by Unity Ads with the Data Privacy icon in the video itself. Unity shows us only totals: how many videos were watched and what they earned.</p>
-<p>If you do not want Unity to receive anything, do not start the videos.</p>
+<p><strong>In short: an ad plays only when you start it, and you can play the whole game without ads.</strong></p>
+<p>Starting with version 1.3, you can watch a short video and get a bonus for it. A video starts only when you tap "Watch an ad". Not interested? Just skip it: everything in the game is available anyway. The videos are shown by Unity (its LevelPlay and Unity Ads services).</p>
+<p>Before the first video the game asks which ads suit you. Until you answer, Unity receives nothing.</p>
+<ul>
+<li><strong>Regular ads</strong> do not use your interests. The game does not pass on your phone's advertising ID.</li>
+<li><strong>Ads based on my interests</strong> are only for people who are 18 or older and agree. Then Unity and its partners also see the advertising ID, to pick ads for you.</li>
+</ul>
+<p>The bonus is the same. Changed your mind? Switch it in the game's settings.</p>
+<p>When you watch a video, Unity learns:</p>
+<ul>
+<li>your approximate location: the country or city, from your internet (IP) address;</li>
+<li>what phone you have and its technical identifiers;</li>
+<li>whether you watched the video to the end and whether you tapped it;</li>
+<li>how long you use the game and whether the ad worked properly.</li>
+</ul>
+<p>This is needed to show the video, count views and filter out fake ones. Unity shares part of this with its advertising partners; the details are in <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's policy</a>. You can see and delete this data right in the video, with the Data Privacy icon. The game does not tell Unity your name, email or progress. Unity shows us only totals: how many videos were watched and what they earned.</p>
 
 <h3>Android backup</h3>
 <p>Starting with version 1.2, the game allows Android's standard backup. If backup is turned on in your device settings, Android may copy the files listed above to your Google account, or directly to a new phone during its setup, and restore them when you install the game again. Android makes this backup and Google stores it under your account; we have no access to it. You can turn backup off in your Android settings.</p>
@@ -70,7 +82,7 @@
 <p>Прогресс, выбранное название компании и настройки игра хранит в своей закрытой папке на вашем устройстве. Ещё она узнаёт язык телефона, размер текста, время и часовой пояс, а также звучит ли сейчас другое приложение — но не какое и не что именно. Это нужно только на самом устройстве: выбрать язык и размер текста, считать, сколько заработал гараж, пока игра закрыта, молчать поверх вашей музыки.</p>
 <p>Если вы играли в прежнюю версию, её последнее сохранение лежит на телефоне отдельным неизменённым файлом вместе с тем, что в нём было записано, например с возрастной группой, если вы её выбирали.</p>
 <p>Ещё игра хранит на телефоне короткий список своих ошибок: что случилось, когда и на каком экране. Почему она закрылась в прошлый раз, она узнаёт у Android. Этот список никуда не отправляется и в резервную копию, о которой сказано ниже, не входит. В окне «Об игре» отчёт об ошибках можно прочитать целиком и, если захотите, самому отправить нам письмом. В отчёте есть модель телефона, версия Android, размер экрана, язык, расход памяти, итог проверки скорости, чем кончились последний вход в Google и последняя просьба об уведомлениях (с версиями служб Google и подписью самой игры) и список ошибок. Имени, аккаунта, номеров устройства и сохранённого прогресса в нём нет.</p>
-<p>Сама игра просит два разрешения Android: вибрацию и уведомления. Остальные, например доступ в интернет и рекламный идентификатор, нужны рекламной библиотеке, о которой сказано ниже, и вопросов на экране они не вызывают. Уведомления — по желанию: игра один раз спросит, напоминать ли, когда что-то готово, присылает не больше двух в день, ночью молчит, и их можно выключить в настройках. Показывает их сам телефон, в интернет ничего не уходит.</p>
+<p>Сама игра просит два разрешения Android: вибрацию и уведомления. Остальные, например доступ в интернет и рекламный идентификатор, нужны только для роликов, о них ниже. Уведомления — по желанию: игра один раз спросит, напоминать ли, когда что-то готово, присылает не больше двух в день, ночью молчит, и их можно выключить в настройках. Показывает их сам телефон, в интернет ничего не уходит.</p>
 
 <h3 id="cloud-ru">Google Play Игры: прогресс в вашем аккаунте</h3>
 <p>Google Play Игры могут хранить копию вашего прогресса, чтобы вы продолжили на другом телефоне. Если на телефоне уже есть профиль Play Игр, игра сама входит в него при запуске. Если профиля нет, игра никуда не входит, пока вы не нажмёте «Войти в Google Play Игры». Играть можно и без входа: тогда прогресс остаётся только на телефоне.</p>
@@ -80,10 +92,22 @@
 <p>Чтобы игра больше не входила сама, откройте Google Play, нажмите на значок профиля, затем «Настройки», «Общие», «Профиль Play Games», «Аккаунт для входа». Игра продолжит работать и без этого.</p>
 
 <h3 id="ads-ru">Реклама за бонус</h3>
-<p>Начиная с версии 1.3 в игре есть ролики с рекламой. Они идут, только если вы сами нажали «Посмотреть рекламу», и дают бонус внутри игры. Смотреть их не обязательно: всё в игре доступно и без них. Показывает ролики Unity (сервисы Unity LevelPlay и Unity Ads, компания Unity Technologies).</p>
-<p>Перед первым роликом игра спрашивает, какую рекламу показывать, и до ответа рекламная библиотека ничего не отправляет. «Обычная реклама» — без подбора по интересам: рекламный идентификатор телефона игра Unity не передаёт. «Реклама по моим интересам» — только если вам есть 18 лет и вы согласились: тогда Unity и её партнёры используют и рекламный идентификатор. Бонус в обоих случаях одинаковый. Изменить выбор можно в любой момент в настройках игры.</p>
-<p>Чтобы показать ролик, посчитать показы и защититься от мошенничества, Unity получает: IP-адрес и по нему примерное место, сведения об устройстве и его номера, что вы сделали с рекламой, сколько времени пользуетесь приложением, технические сведения о работе рекламы. Часть этого она передаёт рекламным партнёрам. Unity делает это по <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">своей политике</a>. Посмотреть и удалить данные, которые собрал Unity Ads, можно значком Data Privacy в самом ролике. Нам Unity показывает только общие числа: сколько роликов посмотрели и сколько они принесли.</p>
-<p>Не хотите, чтобы Unity что-либо получала, — не включайте ролики.</p>
+<p><strong>Коротко: рекламу включаете только вы сами, и играть можно совсем без неё.</strong></p>
+<p>С версии 1.3 в игре можно посмотреть короткий ролик и получить за это бонус. Ролик начинается, только когда вы нажали «Посмотреть рекламу». Не хотите — не смотрите: всё в игре доступно и так. Ролики показывает компания Unity (её сервисы LevelPlay и Unity Ads).</p>
+<p>Перед первым роликом игра спросит, какая реклама вам подходит. Пока вы не ответили, Unity ничего не получает.</p>
+<ul>
+<li><strong>Обычная</strong> — без учёта ваших интересов. Рекламный идентификатор телефона игра не передаёт.</li>
+<li><strong>По интересам</strong> — только если вам есть 18 лет и вы согласились. Тогда Unity и её партнёры видят и рекламный идентификатор, чтобы подбирать рекламу.</li>
+</ul>
+<p>Бонус одинаковый. Передумали — поменяйте выбор в настройках игры.</p>
+<p>Когда вы смотрите ролик, Unity узнаёт:</p>
+<ul>
+<li>примерное место: страну или город по адресу в интернете (IP);</li>
+<li>какой у вас телефон и его технические номера;</li>
+<li>досмотрели ли вы ролик и нажимали ли на него;</li>
+<li>сколько времени вы пользуетесь игрой и нормально ли сработала реклама.</li>
+</ul>
+<p>Это нужно, чтобы показать ролик, посчитать просмотры и отсеять накрутку. Часть этих сведений Unity передаёт своим рекламным партнёрам; подробности — в <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">политике Unity</a>. Посмотреть и удалить их можно прямо в ролике, значок Data Privacy. Вашего имени, почты и прогресса игра Unity не сообщает. Нам Unity показывает только общие числа: сколько роликов посмотрели и сколько они принесли.</p>
 
 <h3>Резервная копия Android</h3>
 <p>Начиная с версии 1.2 игра разрешает обычное резервное копирование Android. Если оно включено в настройках устройства, Android может скопировать перечисленные выше файлы в ваш аккаунт Google или сразу на новый телефон при его настройке и вернуть их, когда вы снова установите игру. Копию делает Android, а хранит Google в вашем аккаунте; у нас нет к ней доступа. Резервное копирование можно выключить в настройках Android.</p>
@@ -113,7 +137,7 @@
 <p>Прогрес, обрану назву компанії та налаштування гра зберігає у своїй закритій папці на вашому пристрої. Ще вона дізнається мову телефону, розмір тексту, час і часовий пояс, а також чи звучить зараз інший застосунок — але не який і не що саме. Це потрібно лише на самому пристрої: обрати мову й розмір тексту, рахувати, скільки заробив гараж, поки гру закрито, мовчати поверх вашої музики.</p>
 <p>Якщо ви грали в попередню версію, її останнє збереження лежить на телефоні окремим незміненим файлом разом із тим, що в ньому було записано, наприклад із віковою групою, якщо ви її обирали.</p>
 <p>Ще гра зберігає на телефоні короткий список своїх помилок: що сталося, коли й на якому екрані. Чому вона закрилася минулого разу, вона дізнається в Android. Цей список нікуди не надсилається й до резервної копії, про яку сказано нижче, не входить. У вікні «Про гру» звіт про помилки можна прочитати повністю і, якщо захочете, самостійно надіслати нам листом. У звіті є модель телефону, версія Android, розмір екрана, мова, використання пам'яті, підсумок перевірки швидкості, чим закінчилися останній вхід у Google і останнє прохання про сповіщення (з версіями служб Google і підписом самої гри) та список помилок. Імені, облікового запису, номерів пристрою та збереженого прогресу в ньому немає.</p>
-<p>Сама гра просить два дозволи Android: вібрацію та сповіщення. Решта, наприклад доступ до інтернету й рекламний ідентифікатор, потрібні рекламній бібліотеці, про яку сказано нижче, і запитань на екрані вони не викликають. Сповіщення — за бажанням: гра один раз запитає, чи нагадувати, коли щось готово, надсилає не більше двох на день, уночі мовчить, і їх можна вимкнути в налаштуваннях. Показує їх сам телефон, в інтернет нічого не надсилається.</p>
+<p>Сама гра просить два дозволи Android: вібрацію та сповіщення. Решта, наприклад доступ до інтернету й рекламний ідентифікатор, потрібні лише для роликів, про них нижче. Сповіщення — за бажанням: гра один раз запитає, чи нагадувати, коли щось готово, надсилає не більше двох на день, уночі мовчить, і їх можна вимкнути в налаштуваннях. Показує їх сам телефон, в інтернет нічого не надсилається.</p>
 
 <h3 id="cloud-uk">Google Play Ігри: прогрес у вашому обліковому записі</h3>
 <p>Google Play Ігри можуть зберігати копію вашого прогресу, щоб ви продовжили на іншому телефоні. Якщо на телефоні вже є профіль Play Ігор, гра сама входить у нього під час запуску. Якщо профілю немає, гра нікуди не входить, доки ви не натиснете «Увійти в Google Play Ігри». Грати можна й без входу: тоді прогрес залишається лише на телефоні.</p>
@@ -123,10 +147,22 @@
 <p>Щоб гра більше не входила сама, відкрийте Play Маркет, натисніть значок профілю, потім «Налаштування», «Загальні», «Профіль у Play Іграх», «Увійти в обліковий запис». Гра працюватиме далі й без цього.</p>
 
 <h3 id="ads-uk">Реклама за бонус</h3>
-<p>Починаючи з версії 1.3 у грі є ролики з рекламою. Вони йдуть, лише якщо ви самі натиснули «Подивитися рекламу», і дають бонус усередині гри. Дивитися їх не обов'язково: усе в грі доступне й без них. Показує ролики Unity (сервіси Unity LevelPlay і Unity Ads, компанія Unity Technologies).</p>
-<p>Перед першим роликом гра запитує, яку рекламу показувати, і до відповіді рекламна бібліотека нічого не надсилає. «Звичайна реклама» — без добору за інтересами: рекламний ідентифікатор телефону гра Unity не передає. «Реклама за моїми інтересами» — лише якщо вам є 18 років і ви погодилися: тоді Unity та її партнери використовують і рекламний ідентифікатор. Бонус в обох випадках однаковий. Змінити вибір можна будь-коли в налаштуваннях гри.</p>
-<p>Щоб показати ролик, порахувати перегляди й захиститися від шахрайства, Unity отримує: IP-адресу і за нею приблизне місце, відомості про пристрій і його номери, що ви зробили з рекламою, скільки часу користуєтеся застосунком, технічні відомості про роботу реклами. Частину цього вона передає рекламним партнерам. Unity робить це за <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">своєю політикою</a>. Переглянути й видалити дані, які зібрав Unity Ads, можна значком Data Privacy у самому ролику. Нам Unity показує лише загальні числа: скільки роликів подивилися і скільки вони принесли.</p>
-<p>Не хочете, щоб Unity щось отримувала, — не вмикайте ролики.</p>
+<p><strong>Коротко: рекламу вмикаєте лише ви самі, і грати можна зовсім без неї.</strong></p>
+<p>З версії 1.3 у грі можна подивитися короткий ролик і отримати за це бонус. Ролик починається, лише коли ви натиснули «Подивитися рекламу». Не хочете — не дивіться: усе в грі доступне й так. Ролики показує компанія Unity (її сервіси LevelPlay і Unity Ads).</p>
+<p>Перед першим роликом гра запитає, яка реклама вам підходить. Доки ви не відповіли, Unity нічого не отримує.</p>
+<ul>
+<li><strong>Звичайна</strong> — без урахування ваших інтересів. Рекламний ідентифікатор телефону гра не передає.</li>
+<li><strong>За інтересами</strong> — лише якщо вам є 18 років і ви погодилися. Тоді Unity та її партнери бачать і рекламний ідентифікатор, щоб добирати рекламу.</li>
+</ul>
+<p>Бонус однаковий. Передумали — змініть вибір у налаштуваннях гри.</p>
+<p>Коли ви дивитеся ролик, Unity дізнається:</p>
+<ul>
+<li>приблизне місце: країну або місто за адресою в інтернеті (IP);</li>
+<li>який у вас телефон і його технічні номери;</li>
+<li>чи додивилися ви ролик і чи натискали на нього;</li>
+<li>скільки часу ви користуєтеся грою і чи нормально спрацювала реклама.</li>
+</ul>
+<p>Це потрібно, щоб показати ролик, порахувати перегляди й відсіяти накрутку. Частину цих відомостей Unity передає своїм рекламним партнерам; подробиці — у <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">політиці Unity</a>. Переглянути й видалити їх можна просто в ролику, значок Data Privacy. Вашого імені, пошти та прогресу гра Unity не повідомляє. Нам Unity показує лише загальні числа: скільки роликів подивилися і скільки вони принесли.</p>
 
 <h3>Резервна копія Android</h3>
 <p>Починаючи з версії 1.2 гра дозволяє звичайне резервне копіювання Android. Якщо його ввімкнено в налаштуваннях пристрою, Android може скопіювати перелічені вище файли до вашого облікового запису Google або одразу на новий телефон під час його налаштування та повернути їх, коли ви знову встановите гру. Копію робить Android, а зберігає Google у вашому обліковому записі; ми не маємо до неї доступу. Резервне копіювання можна вимкнути в налаштуваннях Android.</p>
